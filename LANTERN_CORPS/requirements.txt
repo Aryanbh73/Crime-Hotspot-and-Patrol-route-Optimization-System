@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+scipy
+pydantic
+python-multipart
+python-dotenv
+aiofiles
+pytest
+httpx
+streamlit
+folium
+streamlit-folium
+matplotlib

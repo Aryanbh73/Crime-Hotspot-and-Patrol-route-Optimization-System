@@ -1,0 +1,23 @@
+node_id,name,latitude,longitude
+A,Delhi Central HQ (Connaught Place),28.6315,77.2167
+B,Delhi North Sector (Civil Lines),28.7041,77.1025
+C,Delhi West Sector (Dwarka / Janakpuri),28.5921,77.0460
+D,Delhi South Sector (Saket / Hauz Khas),28.5245,77.1855
+E,Delhi East Sector (Laxmi Nagar / Anand Vihar),28.6279,77.2784
+F,DND Flyway & Ring Road Junction,28.5700,77.2800
+G,Ghaziabad - Indirapuram / Vaishali Post,28.6415,77.3714
+H,Ghaziabad - Central (Raj Nagar Precinct),28.6692,77.4538
+I,Faridabad - North Precinct (Sector 15 / NIT),28.4089,77.3178
+J,Faridabad - South Post (Ballabhgarh),28.3364,77.3245
+K,Delhi-Meerut Expressway Interchange 1,28.6350,77.3100
+L,Delhi-Meerut Expressway Interchange 2,28.7500,77.5200
+M,Meerut - Partapur Highway Outpost,28.9320,77.6350
+N,Meerut - Cantt & Civil Lines Precinct,28.9845,77.7064
+O,Outer Ring Road North Interchange,28.7150,77.1650
+P,Noida Sector 62 Link Junction,28.6200,77.3600
+Q,Mathura Road Highway Corridor Link,28.4600,77.3100
+R,Grand Trunk Road Inter-State Hub,28.8500,77.5800
+S,Meerut Bypass Highway Corridor,28.9500,77.6800
+T,NCR Regional Dispatch Terminal (Target),28.9800,77.7100
+Y,Isolated Border Outpost Alpha,28.5020,77.2950
+Z,Isolated Border Outpost Beta,28.5150,77.2800
